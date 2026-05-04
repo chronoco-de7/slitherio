@@ -1,0 +1,28 @@
+{
+  "name": "Slitherio PixiJS Game",
+  "version": "1.0.0",
+  "description": "A simple PIXI.js project with a circle that follows the mouse",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx vite",
+    "dev": "npx vite",
+    "build": "npx vite build",
+    "preview": "npx vite preview"
+  },
+  "dependencies": {
+    "msgpack-js": "^0.3.0",
+    "pixi.js": "^7.4.2"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "vite": "^5.0.0"
+  },
+  "keywords": [
+    "pixi",
+    "javascript",
+    "canvas",
+    "mouse-follower"
+  ],
+  "author": "",
+  "license": "MIT"
+}

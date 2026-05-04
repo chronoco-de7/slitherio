@@ -1,0 +1,17 @@
+node_modules
+
+client/node_modules/
+
+client/build
+
+client/dist
+
+server/node_modules/
+
+server/.env
+
+server/.env.local
+
+.DS_Store
+
+package-lock.json

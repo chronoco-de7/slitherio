@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    padding: 0;
+    color: rgba(255, 255, 255, 0.87);
+    background-color: #000000;
+    overflow: hidden;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#app {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #444444;
+}
+
+#startup {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#fname {
+    width: 200px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: 1px solid dodgerblue;
+    background-color: #cccccc30;
+    color: white;
+}
+
+#fname:focus {
+    outline: 0;
+}
+
+#bstart {
+    width: 200px;
+    padding: 10px;
+    border: 0;
+    border-radius: 10px;
+    background-color: dodgerblue;
+    color: white;
+    font-size: 1rem;
+    box-shadow: 0 2px 3px #ffffff30;
+    cursor: pointer;
+}
